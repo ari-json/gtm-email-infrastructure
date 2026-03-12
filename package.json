@@ -1,0 +1,33 @@
+{
+  "name": "gtm-email-infrastructure",
+  "version": "1.0.0",
+  "description": "Cold email campaign infrastructure toolkit — multi-domain rotation, deliverability monitoring, webhook handling, and reply classification.",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsx src/index.ts",
+    "start": "node dist/index.js",
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "dependencies": {
+    "hono": "^4.4.0",
+    "@hono/node-server": "^1.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.14.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.6.0",
+    "tsx": "^4.15.0"
+  },
+  "keywords": [
+    "cold-email",
+    "email-infrastructure",
+    "deliverability",
+    "gtm",
+    "campaign-management",
+    "domain-rotation"
+  ],
+  "license": "MIT"
+}
